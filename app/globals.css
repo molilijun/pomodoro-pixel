@@ -1,0 +1,141 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Pixel font */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+body {
+  font-family: 'Press Start 2P', monospace;
+  background: #0f0f1a;
+  color: #fff;
+  image-rendering: pixelated;
+}
+
+/* Pixel grid background */
+.pixel-grid {
+  background-image:
+    linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+
+/* Pixel button */
+.btn-pixel {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 12px;
+  padding: 14px 28px;
+  background: #c0392b;
+  border: 3px solid #e74c3c;
+  color: #fff;
+  cursor: pointer;
+  box-shadow:
+    4px 4px 0 rgba(0,0,0,0.4),
+    inset -2px -2px 0 rgba(0,0,0,0.2),
+    inset 2px 2px 0 rgba(255,255,255,0.15);
+  transition: none;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  display: inline-block;
+  text-decoration: none;
+}
+.btn-pixel:hover {
+  background: #e74c3c;
+  border-color: #ff6b6b;
+}
+.btn-pixel:active {
+  transform: translate(2px, 2px);
+  box-shadow:
+    2px 2px 0 rgba(0,0,0,0.4),
+    inset -1px -1px 0 rgba(0,0,0,0.2);
+}
+
+.btn-pixel-green {
+  background: #27ae60;
+  border-color: #2ecc71;
+  box-shadow:
+    4px 4px 0 rgba(0,0,0,0.4),
+    inset -2px -2px 0 rgba(0,0,0,0.2),
+    inset 2px 2px 0 rgba(255,255,255,0.15);
+}
+.btn-pixel-green:hover {
+  background: #2ecc71;
+  border-color: #58d68d;
+}
+
+.btn-pixel-blue {
+  background: #2980b9;
+  border-color: #3498db;
+  box-shadow:
+    4px 4px 0 rgba(0,0,0,0.4),
+    inset -2px -2px 0 rgba(0,0,0,0.2),
+    inset 2px 2px 0 rgba(255,255,255,0.15);
+}
+.btn-pixel-blue:hover {
+  background: #3498db;
+  border-color: #5dade2;
+}
+
+/* Pixel border box */
+.pixel-box {
+  border: 3px solid rgba(255,255,255,0.1);
+  background: rgba(0,0,0,0.3);
+  padding: 24px;
+}
+
+/* Pixel title */
+.pixel-title {
+  text-shadow:
+    4px 4px 0 rgba(0,0,0,0.4),
+    -1px -1px 0 rgba(255,255,255,0.05);
+}
+
+/* Tomato pixel art (CSS recreation) */
+.tomato-pixel {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  background: #e74c3c;
+  box-shadow:
+    /* Leaf */
+    0 -8px 0 #27ae60,
+    4px -8px 0 #1e8449,
+    -4px -8px 0 #27ae60,
+    /* Top row */
+    -8px 0 0 #e74c3c,
+    8px 0 0 #e74c3c,
+    /* Highlight */
+    -4px 4px 0 #ff6b6b,
+    0 4px 0 #e74c3c,
+    4px 4px 0 #e74c3c,
+    /* Shadow */
+    -8px 8px 0 #c0392b,
+    -4px 8px 0 #c0392b,
+    0 8px 0 #c0392b,
+    4px 8px 0 #c0392b,
+    8px 8px 0 #c0392b,
+    /* Bottom */
+    -4px 12px 0 #a93226,
+    0 12px 0 #a93226,
+    4px 12px 0 #a93226;
+}
+
+/* Pixelated border decoration */
+.pixel-border {
+  position: relative;
+}
+.pixel-border::before {
+  content: '';
+  position: absolute;
+  inset: -8px;
+  border: 2px solid rgba(255,255,255,0.06);
+  pointer-events: none;
+}
+
+/* Dot pattern pixel art for hero */
+.pixel-art-tomato {
+  position: relative;
+  width: 160px;
+  height: 160px;
+  margin: 0 auto;
+}
