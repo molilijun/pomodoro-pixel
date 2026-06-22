@@ -1,0 +1,6 @@
+将打包好的安装包放到此目录:
+- pomodoro-pixel-win-setup.exe
+- pomodoro-pixel-mac.dmg
+
+当前应用已打包至: D:/pomodoro/dist/Pomodoro-Pixel-win32-x64/
+总大小: 259MB

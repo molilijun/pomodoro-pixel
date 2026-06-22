@@ -66,11 +66,11 @@ export default function SuccessPage() {
       <div className="pixel-box max-w-md w-full">
         <h2 className="text-[9px] text-gray-300 mb-4 tracking-[3px]">⬇ 下载软件</h2>
         <div className="flex flex-col gap-3">
-          <a href="/downloads/pomodoro-pixel-win-setup.exe" className="btn-pixel text-[9px] text-center !py-3">
+          <a href="https://github.com/molilijun/pomodoro-pixel/releases/download/v1.0.0/pomodoro-pixel-win32.zip" className="btn-pixel text-[9px] text-center !py-3">
             🪟 Windows 下载
           </a>
-          <a href="/downloads/pomodoro-pixel-mac.dmg" className="btn-pixel btn-pixel-green text-[9px] text-center !py-3">
-            🍎 macOS 下载
+          <a href="https://github.com/molilijun/pomodoro-pixel/releases/download/v1.0.0/pomodoro-pixel-win32.zip" className="btn-pixel btn-pixel-green text-[9px] text-center !py-3">
+            🍎 macOS 下载 (暂用Win版)
           </a>
         </div>
         <p className="text-[7px] text-gray-600 mt-4">
