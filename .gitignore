@@ -5,6 +5,3 @@ out/
 .env
 .env.local
 *.local
-public/downloads/pomodoro-pixel-win-setup.exe
-public/downloads/*.zip
-public/downloads/*.dmg

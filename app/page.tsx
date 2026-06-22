@@ -61,10 +61,10 @@ export default function HomePage() {
           </div>
           <div className="text-[8px] text-gray-500 mb-8 tracking-wider">Windows / macOS</div>
 
-          <a href="https://github.com/molilijun/pomodoro-pixel/releases/download/v1.0.0/pomodoro-pixel-win32.zip" className="btn-pixel w-full block">
-            ⬇ Windows 下载
+          <a href="/api/download" className="btn-pixel w-full block">
+            ⬇ Windows 下载 (110MB)
           </a>
-          <a href="https://github.com/molilijun/pomodoro-pixel/releases/download/v1.0.0/pomodoro-pixel-win32.zip" className="btn-pixel btn-pixel-green w-full block mt-3">
+          <a href="/api/download" className="btn-pixel btn-pixel-green w-full block mt-3">
             ⬇ macOS 下载 (暂用Win版)
           </a>
         </div>
