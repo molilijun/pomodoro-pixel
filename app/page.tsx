@@ -62,7 +62,7 @@ export default function HomePage() {
           <div className="text-[8px] text-gray-500 mb-8 tracking-wider">Windows / macOS</div>
 
           <a href="/api/download" className="btn-pixel w-full block">
-            ⬇ Windows 下载 (110MB)
+            ⬇ Windows 下载 (4.1MB)
           </a>
           <a href="/api/download" className="btn-pixel btn-pixel-green w-full block mt-3">
             ⬇ macOS 下载 (暂用Win版)
