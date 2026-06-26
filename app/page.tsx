@@ -59,14 +59,18 @@ export default function HomePage() {
           <div className="text-5xl text-white mb-2" style={{ fontFamily: "'Press Start 2P', monospace" }}>
             <span className="text-2xl align-top">$</span>0
           </div>
-          <div className="text-[8px] text-gray-500 mb-8 tracking-wider">Windows / macOS</div>
+          <div className="text-[8px] text-gray-500 mb-4 tracking-wider">Windows</div>
 
           <a href="/api/download" className="btn-pixel w-full block">
             ⬇ Windows 下载 (4.1MB)
           </a>
-          <a href="/api/download" className="btn-pixel btn-pixel-green w-full block mt-3">
-            ⬇ macOS 下载 (暂用Win版)
-          </a>
+
+          <div className="mt-6 pt-4" style={{ borderTop: '1px dashed rgba(255,255,255,0.08)' }}>
+            <div className="text-[8px] text-gray-500 mb-3 tracking-wider">Mobile</div>
+            <div className="text-[7px] text-gray-600 leading-relaxed">
+              Mobile app coming soon. Add to your home screen for PWA access to the web version.
+            </div>
+          </div>
         </div>
       </section>
 
